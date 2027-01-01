@@ -48,6 +48,7 @@ words with AI, powered by DALL·E.
 - [OpenAI API Playground](https://platform.openai.com/playground)
 - [Azure OpenAI Service](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/overview)
 - [Code Samples for OpenAI & Azure OpenAI](https://github.com/formulahendry/openai-examples)
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI (`/v1`) and Anthropic (`/v1/messages`) API gateway to 306+ live models, OAuth 2.1 remote MCP server, and open TS/Python/Go/PHP SDKs
 - [ChatGPT plugins](https://openai.com/blog/chatgpt-plugins) - Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-date information, run computations, or use third-party services.
 
 ## Copilot
